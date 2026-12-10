@@ -26,7 +26,7 @@ function App() {
           <PropsParent />*/}
       <BrowserRouter>
       <Routes>
-      {/*<Route path='/usestate' element={<UseStateHook />}></Route>
+      <Route path='/usestate' element={<UseStateHook />}></Route>
       <Route path='' element={<Routing />}></Route>
       <Route path='/props' element={<PropsParent />}></Route>
       <Route path='/day1' element={<Day1 />}></Route>
@@ -39,7 +39,7 @@ function App() {
       <Route path='/contextparent' element={<ContextParent/>}></Route>
       <Route path='/authenparent' element={<AuthenParent/>}></Route>
       <Route path='/languageparent' element={<LanguageParent/>}></Route>
-      <Route path='/cartparent' element={<CartParent/>}></Route>*/}
+      <Route path='/cartparent' element={<CartParent/>}></Route>
       <Route path='/counterparent' element={<CounterParent/>}></Route>
       </Routes>
       </BrowserRouter>
