@@ -1,7 +1,7 @@
 
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import './App.css'
-{/*import Day1 from './components/Day1'
+import Day1 from './components/Day1'
 import PropsParent from './components/PropsParent'
 import UseStateHook from './components/UseStateHook'
 import Routing from './components/Routing'
@@ -14,7 +14,7 @@ import API from './components/API'
 import ContextParent from './components/ContextParent'
 import AuthenParent from './components/AuthenParent'
 import LanguageParent from './components/LanguageParent'
-import CartParent from './components/CartParent'*/}
+import CartParent from './components/CartParent'
 import CounterParent from './components/CounterParent'
 
 function App() {
